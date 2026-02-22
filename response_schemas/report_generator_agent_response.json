@@ -1,0 +1,26 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "699a988bc668848b72d5fdcc",
+  "description": "Compiles trade history, PnL metrics, equity curves, and drawdown data into structured narrative end-of-day and rolling 7-day summary reports",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "key_metrics": "string",
+    "equity_analysis": "string",
+    "strategy_performance": "string",
+    "risk_assessment": "string",
+    "recommendations": "string",
+    "report_period": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "key_metrics": "sample string",
+    "equity_analysis": "sample string",
+    "strategy_performance": "sample string",
+    "risk_assessment": "sample string",
+    "recommendations": "sample string",
+    "report_period": "sample string"
+  }
+}

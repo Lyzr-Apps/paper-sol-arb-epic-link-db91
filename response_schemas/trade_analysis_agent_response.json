@@ -1,0 +1,26 @@
+{
+  "agent_name": "Trade Analysis Agent",
+  "agent_id": "699a988b524b96c0c11e1c9a",
+  "description": "Analyzes individual paper trades or skipped opportunities, explaining arbitrage logic, conservative filter decisions, and expected vs actual fill breakdown",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_summary": "string",
+    "arbitrage_path": "string",
+    "quote_comparison": "string",
+    "conservative_filters": "string",
+    "fill_breakdown": "string",
+    "pnl_analysis": "string",
+    "recommendation": "string"
+  },
+  "example_response": {
+    "analysis_summary": "sample string",
+    "arbitrage_path": "sample string",
+    "quote_comparison": "sample string",
+    "conservative_filters": "sample string",
+    "fill_breakdown": "sample string",
+    "pnl_analysis": "sample string",
+    "recommendation": "sample string"
+  }
+}

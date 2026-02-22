@@ -1,0 +1,21 @@
+{
+  "agent_name": "Alert Composer Agent",
+  "agent_id": "699a988cdd556abc9a926d92",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "alert_type": "string",
+    "alert_title": "string",
+    "alert_message": "string",
+    "severity": "string",
+    "action_required": "string"
+  },
+  "sample_response": {
+    "alert_type": "TRADE_EXECUTED",
+    "alert_title": "Paper Trade Executed: SOL/USDC",
+    "alert_message": "TRADE EXECUTED\nPair: SOL/USDC\nSize: 9.45 SOL ($1,270.43)\nNet PnL: +$2.07 (+0.16%)\nRoute: Raydium -> Orca\nBalance: $15,127.34\nScanning continues.",
+    "severity": "info",
+    "action_required": "No action required. Trade executed within normal parameters."
+  }
+}

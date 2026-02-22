@@ -1,0 +1,22 @@
+{
+  "agent_name": "Alert Composer Agent",
+  "agent_id": "699a988cdd556abc9a926d92",
+  "description": "Drafts concise, actionable alert messages for trade executions, stop-loss/take-profit triggers, API degradation, and liquidity warnings for Telegram/Discord delivery",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "alert_type": "string",
+    "alert_title": "string",
+    "alert_message": "string",
+    "severity": "string",
+    "action_required": "string"
+  },
+  "example_response": {
+    "alert_type": "sample string",
+    "alert_title": "sample string",
+    "alert_message": "sample string",
+    "severity": "sample string",
+    "action_required": "sample string"
+  }
+}

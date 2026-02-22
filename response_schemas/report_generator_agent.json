@@ -1,0 +1,25 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "699a988bc668848b72d5fdcc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "executive_summary": "string",
+    "key_metrics": "string",
+    "equity_analysis": "string",
+    "strategy_performance": "string",
+    "risk_assessment": "string",
+    "recommendations": "string",
+    "report_period": "string"
+  },
+  "sample_response": {
+    "executive_summary": "Paper trading recorded 47 executed trades today with a net PnL of +$127.34 (0.85% return on $15,000 virtual balance). Win rate held steady at 68.1% with max drawdown contained at 1.2%. The SOL/USDC pair contributed 62% of total profits.",
+    "key_metrics": "Total Trades: 47 | Wins: 32 | Losses: 15 | Win Rate: 68.1% | Gross PnL: +$198.50 | Net PnL: +$127.34 | Avg Trade Size: $1,340 | Best Trade: +$12.45 (SOL/USDC) | Worst Trade: -$8.23 (RAY/USDC) | Avg Win: +$6.89 | Avg Loss: -$4.74 | Profit Factor: 1.95",
+    "equity_analysis": "Equity curve showed steady upward trend with two minor dips at 14:30 UTC and 19:15 UTC. Peak equity reached $15,198.50 at 22:00 UTC. Maximum peak-to-trough drawdown was 1.2% ($180) occurring during the 14:30 dip, recovering within 45 minutes. No drawdown exceeded the 3% daily stop-loss threshold.",
+    "strategy_performance": "SOL/USDC: 28 trades, +$78.90 net (best performer) | RAY/USDC: 11 trades, +$31.20 net | BONK/SOL: 8 trades, +$17.24 net (highest win rate 87.5%) | Most profitable hours: 13:00-17:00 UTC (Asian/European overlap) | Least active: 04:00-08:00 UTC",
+    "risk_assessment": "Max Drawdown: 1.2% (well within 3% limit) | Consecutive Losses: 3 max (at 14:30 UTC) | Stop-Loss Triggers: 0 | Daily Exposure: Never exceeded 8.9% of balance | Slippage Impact: Reduced gross profits by 35.8% on average | Largest single-trade risk: $2,680 (17.9% of balance)",
+    "recommendations": "1. Consider increasing profitThreshold from 0.15% to 0.20% to filter low-quality trades (15 trades had <$2 net profit). 2. RAY/USDC pair showed inconsistent performance -- monitor for another week before disabling. 3. Reduce max trade size from 20% to 15% of balance to lower single-trade risk. 4. The 13:00-17:00 UTC window shows strongest performance -- consider allocating more capital during these hours.",
+    "report_period": "End-of-Day Report | Date: 2025-01-15 | Period: 00:00 - 23:59 UTC"
+  }
+}

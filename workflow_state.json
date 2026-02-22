@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "trade_analysis_agent": {
+      "agent_id": "699a988b524b96c0c11e1c9a",
+      "name": "Trade Analysis Agent",
+      "type": "independent"
+    },
+    "report_generator_agent": {
+      "agent_id": "699a988bc668848b72d5fdcc",
+      "name": "Report Generator Agent",
+      "type": "independent",
+      "schedule": {
+        "schedule_id": "699a9895399dfadeac3820b4",
+        "cron_expression": "5 0 * * *",
+        "timezone": "UTC"
+      }
+    },
+    "alert_composer_agent": {
+      "agent_id": "699a988cdd556abc9a926d92",
+      "name": "Alert Composer Agent",
+      "type": "independent"
+    }
+  }
+}

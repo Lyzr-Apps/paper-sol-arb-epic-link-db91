@@ -1,0 +1,25 @@
+{
+  "agent_name": "Trade Analysis Agent",
+  "agent_id": "699a988b524b96c0c11e1c9a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "analysis_summary": "string",
+    "arbitrage_path": "string",
+    "quote_comparison": "string",
+    "conservative_filters": "string",
+    "fill_breakdown": "string",
+    "pnl_analysis": "string",
+    "recommendation": "string"
+  },
+  "sample_response": {
+    "analysis_summary": "This SOL/USDC arbitrage opportunity was detected with a 0.42% gross spread between Jupiter route via Raydium and Orca. After applying conservative execution modeling, the net profit was estimated at 0.18% ($2.34 on $1,300 trade size).",
+    "arbitrage_path": "Leg 1: SOL -> USDC via Raydium (Jupiter Route A) at $134.52/SOL | Leg 2: USDC -> SOL via Orca (Jupiter Route B) at $134.08/SOL | Direction: Buy on Orca, Sell on Raydium",
+    "quote_comparison": "Quote #1 (Raydium): 1 SOL = 134.52 USDC, 9.68 SOL available | Quote #2 (Orca): 1 SOL = 134.08 USDC, 12.3 SOL available | Gross Spread: $0.44/SOL (0.33%)",
+    "conservative_filters": "Slippage Buffer: 0.15% applied (reduced effective spread to 0.18%) | Latency Penalty: 400ms simulated, re-quote probability 12% | Fee Model: 0.003 SOL per leg (priority fee) + 0.25% swap fee | Re-quote Simulation: Passed (spread > 0.10% post-adjustment)",
+    "fill_breakdown": "Expected Fill: 9.68 SOL at $134.52 | Simulated Fill: 9.45 SOL at $134.38 (2.4% partial fill, 0.10% price impact) | Slippage: -$1.32 | Fees: -$0.87",
+    "pnl_analysis": "Gross Profit: $4.26 | Slippage Cost: -$1.32 | Fee Cost: -$0.87 | Net Profit: $2.07 | ROI: 0.16% | Execution Time: 1.2s simulated",
+    "recommendation": "Trade was executed correctly. The conservative model reduced expected profit by 51% from gross, which is within normal range. Consider monitoring Orca liquidity depth -- pool had 12.3 SOL available which limited position size."
+  }
+}
